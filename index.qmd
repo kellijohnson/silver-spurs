@@ -19,8 +19,12 @@ format:
     <button class="home-banner-image-button" type="button" data-full-image="images/SilverSpurBoardMeeting.jpeg" data-full-image-alt="Silver Spur Club board meeting flyer">
       <img src="images/SilverSpurBoardMeeting.jpeg" alt="Silver Spur Club board meeting on Thursday, December 10 at 6 PM">
     </button>
+    <button class="home-banner-image-button" type="button" data-full-image="images/GameShowFlyer.jpg" data-full-image-alt="Christmas Game Show flyer">
+      <img src="images/GameShowFlyer.jpg" alt="Christmas Game Show at the Spurs Arena on December 19th.">
+    </button>
     <img src="images/open_ride.jpg" alt="" aria-hidden="true">
     <img src="images/SilverSpurBoardMeeting.jpeg" alt="" aria-hidden="true">
+    <img src="images/GameShowFlyer.jpg" alt="" aria-hidden="true">
   </div>
 </div>
 
