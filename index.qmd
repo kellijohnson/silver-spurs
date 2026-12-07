@@ -13,10 +13,14 @@ format:
 ```{=html}
 <div class="home-image-banner" aria-label="Featured Silver Spur events">
   <div class="home-image-track">
-    <button class="home-banner-image-button" type="button" data-full-image="images/open_ride.jpg" data-full-image-alt="Kitsap Halloween Bash flyer">
+    <button class="home-banner-image-button" type="button" data-full-image="images/open_ride.jpg" data-full-image-alt="Wed. open ride night flyer">
       <img src="images/open_ride.jpg" alt="Open ride nights at Boand Arena from 5:30--7:30 on Wednesdays">
     </button>
+    <button class="home-banner-image-button" type="button" data-full-image="images/SilverSpurBoardMeeting.jpeg" data-full-image-alt="Silver Spur Club board meeting flyer">
+      <img src="images/SilverSpurBoardMeeting.jpeg" alt="Silver Spur Club board meeting on Thursday, December 10 at 6 PM">
+    </button>
     <img src="images/open_ride.jpg" alt="" aria-hidden="true">
+    <img src="images/SilverSpurBoardMeeting.jpeg" alt="" aria-hidden="true">
   </div>
 </div>
 
